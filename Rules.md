@@ -1,0 +1,4 @@
+> For better CAPUBBS, we need some rules.
+
+* 每一次 commit 的 message 都必须有实际意义。实际意义指别人可以不看代码就知道你大概修改了什么。
+* 所有修改都必须在自己 fork 的 repo 中进行，然后提交 pull request 通过别人的 review 之后再 merge 到主分支。
