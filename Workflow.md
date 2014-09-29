@@ -16,13 +16,14 @@
 
 ### Fork 主代码库至个人代码库 （相同账户只需操作一次）
 * 登陆Github帐号
-* 进入[主代码库](https://github.com/CAPU-ENG/CAPUBBS)
-* 点击右上角的[Fork](https://github.com/CAPU-ENG/CAPUBBS/fork)
+* 配置 SSH: https://help.github.com/articles/generating-ssh-keys
+* 进入主代码库: https://github.com/CAPU-ENG/CAPUBBS
+* Fork 主代码库: https://github.com/CAPU-ENG/CAPUBBS/fork
 * 选择Fork到个人账户
 
 ### Setup 本地代码库 （相同开发环境只需操作一次）
 * 打开终端(*nix)或者git bash(Windows)，`cd`至一个合适的工作目录
-* `git clone https://github.com/<username>/CAPUBBS.git`，用你的用户名替换`<username>`
+* `git clone git@github.com:<username>/CAPUBBS.git`，用你的用户名替换`<username>`
 * Clone完毕后该工作目录下会出现一个名为`CAPUBBS`的文件夹
 * `cd CAPUBBS`即可进入本地代码库（切记这一步，否则很容易出错）
 * `git remote add upstream https://github.com/CAPU-ENG/CAPUBBS.git`
