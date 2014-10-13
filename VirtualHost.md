@@ -5,10 +5,10 @@
 > 3. Access the local version by short url `http://capubbs/`.
 
 1. Append `127.0.0.1 capubbs` to `/etc/hosts`.
-2. Append the following to Apache startup script.
-  * The script should be located at:
-    * For Mac: `/etc/apache2/httpd.conf`.
-    * For CentOS: `/etc/init.d/httpd`.
+2. Create a VirtualHost config file naming `capubbs.conf`.
+  * The file should be located at:
+    * For Mac: `/etc/apache2/other/capubbs.conf`.
+    * For CentOS: `/etc/httpd/conf.d/capubbs.conf`.
   * Replace `[path/to/your/code]` by the path to your code.
     * e.g. for me is `/Users/huxuan/Code/CAPUBBS`.
   ```
