@@ -9,7 +9,7 @@
   * The file should be located at:
     * For Mac: `/etc/apache2/other/capubbs.conf`.
     * For CentOS: `/etc/httpd/conf.d/capubbs.conf`.
-  * Replace `[path/to/your/code]` by the path to your code.
+  * Replace `[path/to/your/code]` by the path to your code. Be careful not to put the code in your private directory so that there will not be issues on permissions. The recommended directory is your home directory `~`.
     * e.g. for me is `/Users/huxuan/Code/CAPUBBS`.
   ```
   <VirtualHost *:80>
@@ -18,6 +18,16 @@
     <Directory [path/to/your/code]>
       Order allow,deny
       Allow from all
+    </Directory>
+  </VirtualHost>
+  ```
+  If your apache version is 2.4 (for most Macs with OS X Yostmite), please use the following code.
+  ```
+  <VirtualHost *:80>
+    ServerName capubbs
+    DocumentRoot [path/to/your/code]
+    <Directory [path/to/your/code]>
+          Require all granted
     </Directory>
   </VirtualHost>
   ```
