@@ -21,13 +21,13 @@
     </Directory>
   </VirtualHost>
   ```
-  If your apache version is 2.4 (for most Macs with OS X Yostmite), please use the following code.
+  If your apache version is 2.4 (for most Macs with OS X Yosemite), please use the following code. Run `apachectl -v` to check your apache version in the terminal.
   ```
   <VirtualHost *:80>
     ServerName capubbs
     DocumentRoot [path/to/your/code]
     <Directory [path/to/your/code]>
-          Require all granted
+      Require all granted
     </Directory>
   </VirtualHost>
   ```
