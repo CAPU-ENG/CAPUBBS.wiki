@@ -20,13 +20,18 @@ Config
 
 CAPUBBS 程序需要这个文件里的信息，这样才知道应该如何连接数据库和“接口API”。所以安装 CAPUBBS 或者升级 CAPUBBS 的时候，您需要建立这个文件并且合理填写每个属性。在发行版本或 git 代码库的根目录下有一个 `config-sample.php`，您可以复制它并重命名为 `config.php` 然后修改它。
 
+
 每一个条目的意思
 ---------------
 
 `CAPU_DB_HOST` 意思是要连接的数据库主机
+
 `CAPU_DB_USER` 意思是数据库用户名
+
 `CAPU_DB_PWD`  意思是数据库密码
+
 `CAPU_JIEKOUAPI` 意思是“接口API”的访问地址，要包含`http://`前缀
+
 
 引用它的人
 ----------
