@@ -8,7 +8,7 @@ First you need to look through the [Workflow](https://github.com/CAPU-ENG/CAPUBB
 
 For apache configuration, you can refer to [VirtualHost](https://github.com/CAPU-ENG/CAPUBBS/wiki/VirtualHost), it's not necessary just in case you have any problem.
 
-Last but not least, there are some [Rules](https://github.com/CAPU-ENG/CAPUBBS/wiki/Rules) we wish you guys can strictly follow. But please keep in mind that they are not limitations, you can challenge it. Our goal is better CAPUBBS.
+Last but not least, there are some [Conventions](https://github.com/CAPU-ENG/CAPUBBS/wiki/Convention) we wish you guys can strictly follow. But please keep in mind that they are not limitations, you can challenge it. Our goal is better CAPUBBS.
 
 ## Before coding contribution!
 
