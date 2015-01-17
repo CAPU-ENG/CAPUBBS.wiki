@@ -42,14 +42,14 @@
 
 ### 修改代码 （直到被merge需要多次执行）
 
-* 切换到一个新分支：`git checkout -b <newfeature>` （分支名称可以起一个有意义的名字）
-* Hack, Hack, Hack ... Commit, Commit, Commit ... (Commit 的 message 要尽量有意义）
+* 切换到新分支：`git checkout -b <newfeature>` （分支名称最好有点意义）
+* Hack, Hack, Hack ... Commit, Commit, Commit ... (Commit 的 message 要有意义）
 * Push 新分支至个人代码库：`git push origin <newfeature>`
 
 ### 提交 pull request 至主代码库 （每次merge之前只需执行一次）
 
-* 进入个人代码库并进入相应的分支，`https://github.com/<username>/CAPUBBS/tree/<newfeature>`
-* 这时你会看到文件目录的上方出现显示个人代码库比主代码库超前（ahead）了若干个commit
+* 进入个人代码库的相应分支，`https://github.com/<username>/CAPUBBS/tree/<newfeature>`
+* 这时你会看到文件目录的上方出现显示比主代码库超前（ahead）了若干个commit
 * 点击右侧有个绿色的pull request按钮，按照要求说明修改内容（注意有意义），提交
 
 ### Code Review
