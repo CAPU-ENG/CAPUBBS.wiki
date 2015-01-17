@@ -30,10 +30,11 @@
 
 > 到这里，你已经成功复制代码到本地并将主代码库设置成名为upstream的remote。
 
-### 同步主代码库 （每次修改之前必须执行）
+### 切换到本地主分支并同步主代码库 （每次修改之前必须执行）
 
 > 在你想对代码进行修改之前，请确保队友知道你要做什么（避免冲突）。然后执行以下步骤来使你的本地代码与主分支同步：
 
+* `git checkout master`
 * `git fetch upstream`
 * `git merge upstream/master`
 
@@ -41,17 +42,13 @@
 
 ### 修改代码 （直到被merge需要多次执行）
 
-* Hack, Hack, Hack ...
-* `git commit [<file0> <file1> ...]` 或者当修改文件比较多时直接 `git commit -a`
-* 写入有意义的message **_尽量让大家通过message能大概知道你干了什么！_**
-
-### Push 本地修改至个人代码库 （每次提交或者更新pull request需至少执行一次）
-
-* `git push origin master`
+* 先切换到一个新的分支：`git checkout -b <newfeature>` （<newfeature>可以起一个相对有意义的名字）
+* Hack, Hack, Hack ... Commit, Commit, Commit ... (Commit 的 message 要尽量有意义）
+* Push 新分支至个人代码库：`git push origin <newfeature>`
 
 ### 提交 pull request 至主代码库 （每次merge之前只需执行一次）
 
-* 进入个人代码库，`https://github.com/<username>/CAPUBBS`
+* 进入个人代码库并进入相应的分支，`https://github.com/<username>/CAPUBBS/tree/<newfeature>`
 * 这时你会看到文件目录的上方出现显示个人代码库比主代码库超前（ahead）了若干个commit
 * 点击右侧有个绿色的pull request按钮，按照要求说明修改内容（注意有意义），提交
 
