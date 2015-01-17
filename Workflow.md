@@ -42,7 +42,7 @@
 
 ### 修改代码 （直到被merge需要多次执行）
 
-* 先切换到一个新的分支：`git checkout -b <newfeature>` （<newfeature>可以起一个相对有意义的名字）
+* 切换到一个新分支：`git checkout -b <newfeature>` （分支名称可以起一个有意义的名字）
 * Hack, Hack, Hack ... Commit, Commit, Commit ... (Commit 的 message 要尽量有意义）
 * Push 新分支至个人代码库：`git push origin <newfeature>`
 
