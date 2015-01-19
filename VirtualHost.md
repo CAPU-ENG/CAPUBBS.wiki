@@ -34,3 +34,4 @@
 3. Restart apache.
   * For both Mac and CentOS: `sudo apachectl restart`.
 4. DONE! Just open any web browser and try `http://capubbs/`!
+5. Change `bbs/lib/mainfunc.php` line 5 from `$url="http://127.0.0.1/api/jiekouapi.php?ip=$ip&token=$token";` to `$url="http://capubbs/api/jiekouapi.php?ip=$ip&token=$token";`
