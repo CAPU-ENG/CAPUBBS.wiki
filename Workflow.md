@@ -36,7 +36,7 @@
 
 * `git checkout master`
 * `git fetch upstream`
-* `git merge upstream/master`
+* `git rebase upstream/master`
 
 > 这时可以确保你的本地代码库已经和主代码库同步。接着就可以在本地代码库进行各种修改。
 
