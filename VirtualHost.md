@@ -8,7 +8,8 @@
 2. Create a VirtualHost config file naming `capubbs.conf`.
   * The file should be located at:
     * For Mac: `/etc/apache2/other/capubbs.conf`.
-    * For CentOS: `/etc/httpd/conf.d/capubbs.conf`.
+    * For RHEL: `/etc/httpd/conf.d/capubbs.conf`.
+    * For Debian: `/etc/apache2/sites-available/capubbs.conf` and execute `sudo a2ensite capubbs`.
   * Replace `[path/to/your/code]` by the path to your code. Be careful not to put the code in your private directory so that there will not be issues on permissions. The recommended directory is your home directory `~`.
     * e.g. for me is `/Users/huxuan/Code/CAPUBBS`.
   ```
