@@ -39,7 +39,19 @@ and [#154](https://github.com/QwertyJack/CAPUBBS/commit/1528f8a4c01d217db38b5146
 However, strict SQL is highly recommended for further coding.
 
 # Virtual host minimal conf
-Once we put the source file into a directory which Apache can access directly, such as `/var/www`, no special permission is needed.
+An experienced SRE would prefer to put source code of the website in some place and make a symbol link to `/var/www/`, as Apache grants full access to `/var/www` by default. Also make sure Apache has `x` permission to all directories along the path to the source code. 
+
+As for out website, it recommended to download the code to `$HOME/<some-path>/CAPUBBS` and make the symbol link by
+```
+sudo ln -s $HOME/<some-path/CAPUBBS> /var/www/
+```
+Test the permission by
+```
+sudo -u <Apache-user> ls -al /var/www/CAPUBBS
+```
+Usually `Apache-user` is `www-data` for Debian and `apache` for RHEL. 
+
+Once doing so, no extra config for access control is required.
 ```
 <VirtualHost *:80>
   DocumentRoot /var/www/CAPUBBS
@@ -47,7 +59,7 @@ Once we put the source file into a directory which Apache can access directly, s
   ServerAlias <foo> <bar>
 </VirtualHost>
 ```
-On current server it seems like
+Our server seems currently like
 ```
 ...
   ServerName cyp.chexie.net
@@ -78,10 +90,9 @@ Make sure add this line in the vhost conf file:
 
 See also ["Config-cgi-bin"](https://github.com/QwertyJack/CAPUBBS/wiki/Config-cgi-bin).
 
-
 # HTTPS
-Since HTTPS becomes popular, we try [letsencrypt](https://certbot.eff.org/#ubuntuxenial-apache).
-we need to install it first.
+Since HTTPS becomes more popular, we try [letsencrypt](https://certbot.eff.org/#ubuntuxenial-apache).
+We need to install it first.
 ```
 sudo apt install letsencrypt python-letsencrypt-apache
 ```
@@ -89,6 +100,6 @@ It has a TUI when executing
 ```
 sudo letsencypt --apache
 ```
-Redirecting all traffic to https is highly recommended.
+It will config itself automatically. Redirecting all traffic to https is highly recommended.
 
 IMPORTANT: the certificate varies when IP changes.
