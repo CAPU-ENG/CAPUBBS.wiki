@@ -103,3 +103,17 @@ sudo letsencypt --apache
 It will config itself automatically. Redirecting all traffic to https is highly recommended.
 
 IMPORTANT: the certificate varies when IP changes.
+
+# Change the ownership to upload
+Apache is run as `www-data:www-data` as default. It may fail to upload files (including images) if Apache does not have access to write some directories, that is:
+```
+.
+./bbsimg/icons/user_upload
+./bbs/images
+./bbs/attachment
+```
+
+If you want Apache to create some dirs under `$myDir` and upload files to those dirs, you also need `SGID` on `$myDir`.
+```
+# chmod u+s $myDir
+```
