@@ -12,7 +12,7 @@ sudo apt install mysql-server apache2 apache2-utils phpmyadmin
 sudo add-apt-repository ppa:ondrej/php
 sudo apt update
 sudo apt install php5.6 php-gettext php-xdebug libapache2-mod-php5.6
-sudo apt install php5.6-curl php5.6-xml php5.6-gd php5.6-mbstring php5.6-mysql php5.6-fpm
+sudo apt install php5.6-curl php5.6-zip php5.6-xml php5.6-gd php5.6-mbstring php5.6-mysql php5.6-fpm
 sudo a2dismod php7.0
 sudo a2enmod php5.6
 sudo a2enmod sudo a2enmod proxy_fcgi setenvif
