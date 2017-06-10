@@ -108,6 +108,7 @@ IMPORTANT: the certificate varies when IP changes.
 Apache is run as `www-data:www-data` as default. It may fail to upload files (including images) if Apache does not have write access to some directories. Those are:
 ```
 .
+./bbsimg/upload
 ./bbsimg/icons/user_upload
 ./bbs/images
 ./bbs/attachment
