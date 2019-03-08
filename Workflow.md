@@ -45,7 +45,7 @@
 * 切换到新分支：`git checkout -b <newfeature>` （分支名称最好有点意义）
 * 根据需要开发代码并测试功能
 * 测试通过后，将改动添加至git: `git add .`
-* 添加commit: `git commit -m "your commit"`  (commit要有意义，每进行一项修改就要commit一次，不要修改了好几个功能一起commit)
+* 添加commit: `git commit -m "your commit"`  (commit要有意义，每进行一项修改就要commit一次，不要修改了好几个功能一起commit,如果要顺带关掉issue的话,在commit里添加Fix #NNN ,其中NNN为对应的issue编号)
 * Push 新分支至个人代码库：`git push origin <newfeature>`
 
 ### 提交 pull request 至主代码库 （每次merge之前只需执行一次）
